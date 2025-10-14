@@ -39,6 +39,8 @@ Here are the key pieces:
                      * This gives us 4 services to display as if they were Themes: 1996-2000, 2001-2005, 2006-2010, and 2011-2015
                      * If we open '1996-2001' the endpoint becomes: https://oceandata.rad.rutgers.edu/arcgis/rest/services/CAS_VTR_BTSmall/1996_2000/MapServer/?f=pjson
                         * That gives us 50+ layers, but if we filter those by applying our 'default_keyword' "Total" to their "name" fields, we get a nice subset to show:
+                           * <img width="417" height="484" alt="image" src="https://github.com/user-attachments/assets/2ec72cbd-7f09-4afb-9ec1-5c8a0055810f" />
+
  
 * To determine how to display the layer (get it's source technology type to infer API, format, etc...) we fall back on the v1 API:
    * [/data_manager/get_layer_details/<layer_id>](https://portal.midatlanticocean.org/data_manager/get_layer_details/2463)
