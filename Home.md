@@ -2,5 +2,5 @@ Welcome to the mp-layers wiki!
 
 # Table of Contents
 * [API](API)
-* Features
+* [Features](Features)
 * User Guide
