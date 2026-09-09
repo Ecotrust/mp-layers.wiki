@@ -18,6 +18,9 @@ Layers define an externally available web map layer, how to display it, and how 
 #### Specific Layers
 When you select a `Layer type` (see the 'Service Technologies' list above), the layer form is expanded to create a supplemental table to store fields that are specific to defining the proposed layer type.
 
+#### Companions
+Sometimes a layer needs additional context from another layer to be clearly understood. You can add any number of 'companion' layers to your layer - they will be activated when your primary layer is activated, and deactivated when your primary layer is deactivated. They may also be deactivated individually, and the companion layer doesn't need to be displayed in another theme (it may need to belong to the invisible 'companion' theme: TBD).
+
 #### Lookup Infos
 see Lookup Infos section below.
 
